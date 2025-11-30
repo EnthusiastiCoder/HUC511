@@ -19,25 +19,35 @@
             margin-bottom: 30px;
         }
 
-        .students {
-            font-size: 18px;
-            line-height: 1.6;
-            margin-bottom: 40px;
-            text-align: left;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
+        .students-row {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            max-width: 100%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .student-card {
             background: white;
-            padding: 20px 30px;
+            padding: 15px 20px;
             border-radius: 12px;
             box-shadow: 0 0 10px rgba(0,0,0,0.08);
+            min-width: 220px;
+            text-align: left;
+        }
+
+        .student-card p {
+            margin: 5px 0;
         }
 
         .btn-container {
             display: flex;
             justify-content: center;
             gap: 20px;
-            margin-top: 30px;
+            margin-top: 40px;
         }
 
         .btn {
@@ -61,26 +71,38 @@
 
     <h1>Exploratory Factor Analysis (EFA)<br>Dolls of Krishnanagar</h1>
 
-    <div class="students">
-        <p><strong>Abir Saha</strong><br>
-           Registration No.: 1058<br>
-           Roll No.: CSE/23010</p>
+    <div class="students-row">
 
-        <p><strong>Akash Chakraborty</strong><br>
-           Registration No.: 1059<br>
-           Roll No.: CSE/23011</p>
+        <div class="student-card">
+            <p><strong>Abir Saha</strong></p>
+            <p>Registration No.: 1058</p>
+            <p>Roll No.: CSE/23010</p>
+        </div>
 
-        <p><strong>Anipriyo Mandal</strong><br>
-           Registration No.: 1065<br>
-           Roll No.: CSE/23017</p>
+        <div class="student-card">
+            <p><strong>Akash Chakraborty</strong></p>
+            <p>Registration No.: 1059</p>
+            <p>Roll No.: CSE/23011</p>
+        </div>
 
-        <p><strong>Arpan Mandal</strong><br>
-           Registration No.: 1075<br>
-           Roll No.: CSE/23027</p>
+        <div class="student-card">
+            <p><strong>Anipriyo Mandal</strong></p>
+            <p>Registration No.: 1065</p>
+            <p>Roll No.: CSE/23017</p>
+        </div>
 
-        <p><strong>Arup Matabber</strong><br>
-           Registration No.: 1076<br>
-           Roll No.: CSE/23028</p>
+        <div class="student-card">
+            <p><strong>Arpan Mandal</strong></p>
+            <p>Registration No.: 1075</p>
+            <p>Roll No.: CSE/23027</p>
+        </div>
+
+        <div class="student-card">
+            <p><strong>Arup Matabber</strong></p>
+            <p>Registration No.: 1076</p>
+            <p>Roll No.: CSE/23028</p>
+        </div>
+
     </div>
 
     <div class="btn-container">
